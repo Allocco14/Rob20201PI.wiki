@@ -11,6 +11,8 @@ En ROS se deben tener instalados los paquetes del Joint_state_controller, effort
 
 La red se creará entre ROS, definiendo uno como maestro y uno como esclavo, de esta manera el esclavo se puede suscribir a los tópicos y nodos del maestro. En el maestro se presentará el robot en Gazebo, en el esclavo se manejará ros. Para este tutorial, tomaremos la dirección IP del maestro como 192.168.1.1 y la del esclavo como 192.168.1.2. 
 
+
+
 1. En las dos terminales de los computadores se debe escribir la siguiente línea de código. Esto para configurar en ambos la dirección IP del maestro.
 
 `export ROS_MASTER_URI=http://192.168.1.1:11311`
@@ -23,7 +25,7 @@ La red se creará entre ROS, definiendo uno como maestro y uno como esclavo, de 
 
 `rosrun gazebo_ros gazebo`
 
-*La carpeta Phantom_Gazebo debe haberse guardado previamente en la carpeta src de [catkin_ws](http://wiki.ros.org/catkin/Tutorials/create_a_workspace). No olvide que al pegar la carpeta debe crear el espacio de trabajo con el comando
+*La carpeta [Phantom_Gazebo](https://github.com/Allocco14/Rob20201PI/tree/ROS) debe haberse guardado previamente en la carpeta src de [catkin_ws](http://wiki.ros.org/catkin/Tutorials/create_a_workspace). No olvide que al pegar la carpeta debe crear el espacio de trabajo con el comando
 `cd catkin_ws`
 `catkin_make`
 
