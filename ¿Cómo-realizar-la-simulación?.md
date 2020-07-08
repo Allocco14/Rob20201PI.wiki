@@ -99,7 +99,7 @@ Esta conexión se puede utilizar también si se tiene linux en una máquina virt
 
 # Apliación de la Interfaz Gráfica
 
-Adicionalmente, se creó una aplicación de la Interfaz Gráfica, de manera que no sea necesario tener Matlab en el computador, la aplicación solo sirve en sistemas operativos Windowns.
+Adicionalmente, se creó una aplicación de la Interfaz Gráfica, de manera que no sea necesario tener Matlab instalado en el computador. Por el momento, la aplicación solo se puede instalar en sistemas operativos MacOS.
 
 Para poder acceder a la aplicación, se debe pedir un permiso al propietario.
 [Instalador de la aplicación](https://drive.google.com/file/d/1-Iy8_m4aqJ4wbvp7QAnj8L2RW0ZxaQfS/view)
